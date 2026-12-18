@@ -1,0 +1,27 @@
+{
+  "Q01": [
+    {
+      "course_id": "FND-01",
+      "title": "Основы Python",
+      "hours": 36
+    }
+  ],
+  "Q05": [
+    {
+      "run_id": "R-DB2-M",
+      "student_id": null,
+      "score": null
+    },
+    {
+      "run_id": "R-VIS-M",
+      "student_id": "S-003",
+      "score": null
+    }
+  ],
+  "Q09": [
+    {
+      "student_id": "S-001",
+      "display_name": "Алиса"
+    }
+  ]
+}

@@ -1,0 +1,1197 @@
+{
+  "version": 1,
+  "instructors": [
+    {
+      "code": "T-01",
+      "name": "Преподаватель 01"
+    },
+    {
+      "code": "T-02",
+      "name": "Преподаватель 02"
+    },
+    {
+      "code": "T-03",
+      "name": "Преподаватель 03"
+    },
+    {
+      "code": "T-04",
+      "name": "Преподаватель 04"
+    },
+    {
+      "code": "T-05",
+      "name": "Преподаватель 05"
+    },
+    {
+      "code": "T-06",
+      "name": "Преподаватель 06"
+    }
+  ],
+  "courses": [
+    {
+      "code": "FND-01",
+      "label": "Основы Python",
+      "hours": 36,
+      "level": "foundation"
+    },
+    {
+      "code": "ALG-01",
+      "label": "Алгоритмы",
+      "hours": 48,
+      "level": "foundation"
+    },
+    {
+      "code": "DB-01",
+      "label": "Модели данных",
+      "hours": 54,
+      "level": "practice"
+    },
+    {
+      "code": "DB-02",
+      "label": "SQL и соединения",
+      "hours": 48,
+      "level": "practice"
+    },
+    {
+      "code": "DB-03",
+      "label": "Проектирование баз данных",
+      "hours": 72,
+      "level": "advanced"
+    },
+    {
+      "code": "ANA-01",
+      "label": "Анализ данных",
+      "hours": 54,
+      "level": "practice"
+    },
+    {
+      "code": "VIS-01",
+      "label": "Визуализация данных",
+      "hours": 36,
+      "level": "advanced"
+    },
+    {
+      "code": "QA-01",
+      "label": "Тестирование данных",
+      "hours": 42,
+      "level": "advanced"
+    }
+  ],
+  "runs": [
+    {
+      "code": "R-FND-A",
+      "course": "FND-01",
+      "teacher": "T-01",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2025-12-15",
+        "start": "2026-01-12",
+        "end": "2026-01-30"
+      },
+      "seats": 32
+    },
+    {
+      "code": "R-FND-B",
+      "course": "FND-01",
+      "teacher": "T-02",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2025-12-15",
+        "start": "2026-01-19",
+        "end": "2026-02-06"
+      },
+      "seats": 24
+    },
+    {
+      "code": "R-ALG-A",
+      "course": "ALG-01",
+      "teacher": "T-03",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2025-12-16",
+        "start": "2026-01-19",
+        "end": "2026-02-06"
+      },
+      "seats": 26
+    },
+    {
+      "code": "R-DB1-A",
+      "course": "DB-01",
+      "teacher": "T-01",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2026-02-12",
+        "start": "2026-03-02",
+        "end": "2026-03-27"
+      },
+      "seats": 24
+    },
+    {
+      "code": "R-ANA-A",
+      "course": "ANA-01",
+      "teacher": "T-04",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2026-02-12",
+        "start": "2026-03-09",
+        "end": "2026-04-03"
+      },
+      "seats": 22
+    },
+    {
+      "code": "R-DB2-A",
+      "course": "DB-02",
+      "teacher": "T-02",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2026-04-03",
+        "start": "2026-05-04",
+        "end": "2026-05-29"
+      },
+      "seats": 24
+    },
+    {
+      "code": "R-DB3-A",
+      "course": "DB-03",
+      "teacher": "T-04",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 9
+    },
+    {
+      "code": "R-DB3-B",
+      "course": "DB-03",
+      "teacher": "T-05",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-14",
+        "end": "2027-01-22"
+      },
+      "seats": 1
+    },
+    {
+      "code": "R-VIS-A",
+      "course": "VIS-01",
+      "teacher": "T-05",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 16
+    },
+    {
+      "code": "R-QA-A",
+      "course": "QA-01",
+      "teacher": "T-06",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 6
+    },
+    {
+      "code": "R-BROKEN",
+      "course": "NO-COURSE",
+      "teacher": "T-01",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 6
+    },
+    {
+      "code": "R-NO-SEATS",
+      "course": "QA-01",
+      "teacher": "T-04",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-09",
+        "end": "2027-01-15"
+      },
+      "seats": 0
+    }
+  ],
+  "prerequisites": [
+    {
+      "course": "DB-01",
+      "requires": "FND-01"
+    },
+    {
+      "course": "DB-02",
+      "requires": "DB-01"
+    },
+    {
+      "course": "DB-03",
+      "requires": "DB-02"
+    },
+    {
+      "course": "DB-03",
+      "requires": "ALG-01"
+    },
+    {
+      "course": "ANA-01",
+      "requires": "FND-01"
+    },
+    {
+      "course": "VIS-01",
+      "requires": "ANA-01"
+    },
+    {
+      "course": "QA-01",
+      "requires": "DB-02"
+    },
+    {
+      "course": "FND-01",
+      "requires": "DB-03"
+    }
+  ],
+  "activity": [
+    {
+      "student": "S-001",
+      "run": "R-FND-A",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 69,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-002",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 97,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-FND-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 92,
+        "date": "2026-02-02"
+      }
+    },
+    {
+      "student": "S-004",
+      "run": "R-FND-A",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 83,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-005",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 69,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-006",
+      "run": "R-FND-A",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 79,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-007",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 81,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-008",
+      "run": "R-FND-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 83,
+        "date": "2026-02-02"
+      }
+    },
+    {
+      "student": "S-009",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 99,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-010",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 77,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-011",
+      "run": "R-FND-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 90,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-012",
+      "run": "R-FND-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 65,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-013",
+      "run": "R-FND-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 71,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-014",
+      "run": "R-FND-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 94,
+        "date": "2026-01-31"
+      }
+    },
+    {
+      "student": "S-015",
+      "run": "R-FND-A",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 75,
+        "date": "2026-02-02"
+      }
+    },
+    {
+      "student": "S-016",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 82,
+        "date": "2026-02-02"
+      }
+    },
+    {
+      "student": "S-017",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 81,
+        "date": "2026-02-01"
+      }
+    },
+    {
+      "student": "S-018",
+      "run": "R-FND-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 86,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-019",
+      "run": "R-FND-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 43,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-020",
+      "run": "R-FND-A",
+      "registered": "2025-12-15",
+      "outcome": null
+    },
+    {
+      "student": "S-021",
+      "run": "R-FND-B",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 90,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-022",
+      "run": "R-FND-B",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 70,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-023",
+      "run": "R-FND-B",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 70,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-024",
+      "run": "R-FND-B",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 65,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-025",
+      "run": "R-FND-B",
+      "registered": "2025-12-17",
+      "outcome": {
+        "score": 100,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-026",
+      "run": "R-FND-B",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 99,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-027",
+      "run": "R-FND-B",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 62,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-028",
+      "run": "R-FND-B",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 60,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-029",
+      "run": "R-FND-B",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 98,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-030",
+      "run": "R-FND-B",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 69,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-031",
+      "run": "R-FND-B",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 92,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-032",
+      "run": "R-FND-B",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 67,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-033",
+      "run": "R-FND-B",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 65,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-034",
+      "run": "R-FND-B",
+      "registered": "2025-12-15",
+      "outcome": {
+        "score": 70,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-035",
+      "run": "R-FND-B",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 50,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-036",
+      "run": "R-FND-B",
+      "registered": "2025-12-18",
+      "outcome": null
+    },
+    {
+      "student": "S-001",
+      "run": "R-ALG-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 82,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-002",
+      "run": "R-ALG-A",
+      "registered": "2025-12-17",
+      "outcome": {
+        "score": 73,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-ALG-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 91,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-004",
+      "run": "R-ALG-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 81,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-005",
+      "run": "R-ALG-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 95,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-006",
+      "run": "R-ALG-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 84,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-007",
+      "run": "R-ALG-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 76,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-008",
+      "run": "R-ALG-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 63,
+        "date": "2026-02-07"
+      }
+    },
+    {
+      "student": "S-009",
+      "run": "R-ALG-A",
+      "registered": "2025-12-18",
+      "outcome": {
+        "score": 66,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-010",
+      "run": "R-ALG-A",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 71,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-011",
+      "run": "R-ALG-A",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 83,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-012",
+      "run": "R-ALG-A",
+      "registered": "2025-12-16",
+      "outcome": {
+        "score": 68,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-013",
+      "run": "R-ALG-A",
+      "registered": "2025-12-17",
+      "outcome": {
+        "score": 66,
+        "date": "2026-02-08"
+      }
+    },
+    {
+      "student": "S-014",
+      "run": "R-ALG-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 61,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-015",
+      "run": "R-ALG-A",
+      "registered": "2025-12-19",
+      "outcome": {
+        "score": 65,
+        "date": "2026-02-06"
+      }
+    },
+    {
+      "student": "S-016",
+      "run": "R-ALG-A",
+      "registered": "2025-12-17",
+      "outcome": {
+        "score": 73,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-017",
+      "run": "R-ALG-A",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 42,
+        "date": "2026-02-09"
+      }
+    },
+    {
+      "student": "S-018",
+      "run": "R-ALG-A",
+      "registered": "2025-12-19",
+      "outcome": null
+    },
+    {
+      "student": "S-001",
+      "run": "R-DB1-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 94,
+        "date": "2026-03-27"
+      }
+    },
+    {
+      "student": "S-002",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 89,
+        "date": "2026-03-27"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 84,
+        "date": "2026-03-27"
+      }
+    },
+    {
+      "student": "S-004",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 76,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-005",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 84,
+        "date": "2026-03-29"
+      }
+    },
+    {
+      "student": "S-006",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 63,
+        "date": "2026-03-28"
+      }
+    },
+    {
+      "student": "S-007",
+      "run": "R-DB1-A",
+      "registered": "2026-02-16",
+      "outcome": {
+        "score": 83,
+        "date": "2026-03-28"
+      }
+    },
+    {
+      "student": "S-008",
+      "run": "R-DB1-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 95,
+        "date": "2026-03-27"
+      }
+    },
+    {
+      "student": "S-009",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 62,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-010",
+      "run": "R-DB1-A",
+      "registered": "2026-02-15",
+      "outcome": {
+        "score": 60,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-011",
+      "run": "R-DB1-A",
+      "registered": "2026-02-12",
+      "outcome": {
+        "score": 63,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-012",
+      "run": "R-DB1-A",
+      "registered": "2026-02-16",
+      "outcome": {
+        "score": 85,
+        "date": "2026-03-29"
+      }
+    },
+    {
+      "student": "S-013",
+      "run": "R-DB1-A",
+      "registered": "2026-02-15",
+      "outcome": {
+        "score": 82,
+        "date": "2026-03-29"
+      }
+    },
+    {
+      "student": "S-014",
+      "run": "R-DB1-A",
+      "registered": "2026-02-15",
+      "outcome": {
+        "score": 90,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-015",
+      "run": "R-DB1-A",
+      "registered": "2026-02-13",
+      "outcome": {
+        "score": 67,
+        "date": "2026-03-28"
+      }
+    },
+    {
+      "student": "S-016",
+      "run": "R-DB1-A",
+      "registered": "2026-02-16",
+      "outcome": {
+        "score": 85,
+        "date": "2026-03-28"
+      }
+    },
+    {
+      "student": "S-017",
+      "run": "R-DB1-A",
+      "registered": "2026-02-13",
+      "outcome": {
+        "score": 46,
+        "date": "2026-03-30"
+      }
+    },
+    {
+      "student": "S-018",
+      "run": "R-DB1-A",
+      "registered": "2026-02-15",
+      "outcome": null
+    },
+    {
+      "student": "S-021",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 93,
+        "date": "2026-04-03"
+      }
+    },
+    {
+      "student": "S-022",
+      "run": "R-ANA-A",
+      "registered": "2026-02-13",
+      "outcome": {
+        "score": 97,
+        "date": "2026-04-03"
+      }
+    },
+    {
+      "student": "S-023",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 91,
+        "date": "2026-04-05"
+      }
+    },
+    {
+      "student": "S-024",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 76,
+        "date": "2026-04-03"
+      }
+    },
+    {
+      "student": "S-025",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 71,
+        "date": "2026-04-04"
+      }
+    },
+    {
+      "student": "S-026",
+      "run": "R-ANA-A",
+      "registered": "2026-02-16",
+      "outcome": {
+        "score": 92,
+        "date": "2026-04-03"
+      }
+    },
+    {
+      "student": "S-027",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 97,
+        "date": "2026-04-06"
+      }
+    },
+    {
+      "student": "S-028",
+      "run": "R-ANA-A",
+      "registered": "2026-02-16",
+      "outcome": {
+        "score": 76,
+        "date": "2026-04-05"
+      }
+    },
+    {
+      "student": "S-029",
+      "run": "R-ANA-A",
+      "registered": "2026-02-13",
+      "outcome": {
+        "score": 64,
+        "date": "2026-04-04"
+      }
+    },
+    {
+      "student": "S-030",
+      "run": "R-ANA-A",
+      "registered": "2026-02-13",
+      "outcome": {
+        "score": 86,
+        "date": "2026-04-03"
+      }
+    },
+    {
+      "student": "S-031",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": {
+        "score": 51,
+        "date": "2026-04-04"
+      }
+    },
+    {
+      "student": "S-032",
+      "run": "R-ANA-A",
+      "registered": "2026-02-14",
+      "outcome": null
+    },
+    {
+      "student": "S-001",
+      "run": "R-DB2-A",
+      "registered": "2026-04-07",
+      "outcome": {
+        "score": 83,
+        "date": "2026-05-29"
+      }
+    },
+    {
+      "student": "S-002",
+      "run": "R-DB2-A",
+      "registered": "2026-04-04",
+      "outcome": {
+        "score": 96,
+        "date": "2026-05-29"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-DB2-A",
+      "registered": "2026-04-06",
+      "outcome": {
+        "score": 85,
+        "date": "2026-05-31"
+      }
+    },
+    {
+      "student": "S-004",
+      "run": "R-DB2-A",
+      "registered": "2026-04-07",
+      "outcome": {
+        "score": 88,
+        "date": "2026-05-29"
+      }
+    },
+    {
+      "student": "S-005",
+      "run": "R-DB2-A",
+      "registered": "2026-04-07",
+      "outcome": {
+        "score": 76,
+        "date": "2026-06-01"
+      }
+    },
+    {
+      "student": "S-006",
+      "run": "R-DB2-A",
+      "registered": "2026-04-04",
+      "outcome": {
+        "score": 84,
+        "date": "2026-05-29"
+      }
+    },
+    {
+      "student": "S-007",
+      "run": "R-DB2-A",
+      "registered": "2026-04-07",
+      "outcome": {
+        "score": 100,
+        "date": "2026-05-31"
+      }
+    },
+    {
+      "student": "S-008",
+      "run": "R-DB2-A",
+      "registered": "2026-04-07",
+      "outcome": {
+        "score": 89,
+        "date": "2026-06-01"
+      }
+    },
+    {
+      "student": "S-009",
+      "run": "R-DB2-A",
+      "registered": "2026-04-03",
+      "outcome": {
+        "score": 84,
+        "date": "2026-05-31"
+      }
+    },
+    {
+      "student": "S-010",
+      "run": "R-DB2-A",
+      "registered": "2026-04-06",
+      "outcome": {
+        "score": 69,
+        "date": "2026-05-30"
+      }
+    },
+    {
+      "student": "S-011",
+      "run": "R-DB2-A",
+      "registered": "2026-04-06",
+      "outcome": {
+        "score": 99,
+        "date": "2026-05-31"
+      }
+    },
+    {
+      "student": "S-012",
+      "run": "R-DB2-A",
+      "registered": "2026-04-03",
+      "outcome": {
+        "score": 44,
+        "date": "2026-05-31"
+      }
+    },
+    {
+      "student": "S-013",
+      "run": "R-DB2-A",
+      "registered": "2026-04-04",
+      "outcome": null
+    },
+    {
+      "student": "S-002",
+      "run": "R-DB3-A",
+      "registered": "2026-11-04",
+      "outcome": null
+    },
+    {
+      "student": "S-003",
+      "run": "R-DB3-A",
+      "registered": "2026-11-02",
+      "outcome": null
+    },
+    {
+      "student": "S-004",
+      "run": "R-DB3-A",
+      "registered": "2026-11-03",
+      "outcome": null
+    },
+    {
+      "student": "S-005",
+      "run": "R-DB3-A",
+      "registered": "2026-11-03",
+      "outcome": null
+    },
+    {
+      "student": "S-006",
+      "run": "R-DB3-A",
+      "registered": "2026-11-05",
+      "outcome": null
+    },
+    {
+      "student": "S-002",
+      "run": "R-QA-A",
+      "registered": "2026-11-05",
+      "outcome": null
+    },
+    {
+      "student": "S-003",
+      "run": "R-QA-A",
+      "registered": "2026-11-04",
+      "outcome": null
+    },
+    {
+      "student": "S-004",
+      "run": "R-QA-A",
+      "registered": "2026-11-04",
+      "outcome": null
+    },
+    {
+      "student": "S-005",
+      "run": "R-QA-A",
+      "registered": "2026-11-02",
+      "outcome": null
+    },
+    {
+      "student": "S-006",
+      "run": "R-QA-A",
+      "registered": "2026-11-05",
+      "outcome": null
+    },
+    {
+      "student": "S-007",
+      "run": "R-QA-A",
+      "registered": "2026-11-04",
+      "outcome": null
+    },
+    {
+      "student": "S-999",
+      "run": "R-FND-A",
+      "registered": "2025-12-20",
+      "outcome": null
+    },
+    {
+      "student": "S-040",
+      "run": "R-FND-A",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 150,
+        "date": "2026-01-31"
+      }
+    }
+  ]
+}

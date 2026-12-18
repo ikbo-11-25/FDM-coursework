@@ -1,0 +1,362 @@
+{
+  "format_version": 1,
+  "run": {
+    "run_id": "R-FND-A",
+    "course_id": "FND-01",
+    "instructor_id": "T-01",
+    "term": "2026-SPR",
+    "opens_on": "2025-12-15",
+    "starts_on": "2026-01-12",
+    "ends_on": "2026-01-30",
+    "capacity": 32
+  },
+  "course": {
+    "course_id": "FND-01",
+    "title": "Основы Python",
+    "hours": 36,
+    "category": "foundation"
+  },
+  "instructor": {
+    "instructor_id": "T-01",
+    "display_name": "Преподаватель 01"
+  },
+  "students": [
+    {
+      "student_id": "S-001",
+      "display_name": "Участник А",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-002",
+      "display_name": "Участник А",
+      "cohort": "DEMO-02",
+      "contact_email": "s002@example.invalid"
+    },
+    {
+      "student_id": "S-003",
+      "display_name": "Участник 003",
+      "cohort": "DEMO-03",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-004",
+      "display_name": "Участник 004",
+      "cohort": "DEMO-04",
+      "contact_email": "s004@example.invalid"
+    },
+    {
+      "student_id": "S-005",
+      "display_name": "Участник 005",
+      "cohort": "DEMO-01",
+      "contact_email": "s005@example.invalid"
+    },
+    {
+      "student_id": "S-006",
+      "display_name": "Участник 006",
+      "cohort": "DEMO-02",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-007",
+      "display_name": "Участник 007",
+      "cohort": "DEMO-03",
+      "contact_email": "s007@example.invalid"
+    },
+    {
+      "student_id": "S-008",
+      "display_name": "Участник 008",
+      "cohort": "DEMO-04",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-009",
+      "display_name": "Участник 009",
+      "cohort": "DEMO-01",
+      "contact_email": "s009@example.invalid"
+    },
+    {
+      "student_id": "S-010",
+      "display_name": "Участник 010",
+      "cohort": "DEMO-02",
+      "contact_email": "s010@example.invalid"
+    },
+    {
+      "student_id": "S-011",
+      "display_name": "Участник 011",
+      "cohort": "DEMO-03",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-012",
+      "display_name": "Участник 012",
+      "cohort": "DEMO-04",
+      "contact_email": "s012@example.invalid"
+    },
+    {
+      "student_id": "S-013",
+      "display_name": "Участник 013",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-014",
+      "display_name": "Участник 014",
+      "cohort": "DEMO-02",
+      "contact_email": "s014@example.invalid"
+    },
+    {
+      "student_id": "S-015",
+      "display_name": "Участник 015",
+      "cohort": "DEMO-03",
+      "contact_email": "s015@example.invalid"
+    },
+    {
+      "student_id": "S-016",
+      "display_name": "Участник 016",
+      "cohort": "DEMO-04",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-017",
+      "display_name": "Участник 017",
+      "cohort": "DEMO-01",
+      "contact_email": "s017@example.invalid"
+    },
+    {
+      "student_id": "S-018",
+      "display_name": "Участник 018",
+      "cohort": "DEMO-02",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-019",
+      "display_name": "Участник 019",
+      "cohort": "DEMO-03",
+      "contact_email": "s019@example.invalid"
+    },
+    {
+      "student_id": "S-020",
+      "display_name": "Участник 020",
+      "cohort": "DEMO-04",
+      "contact_email": "s020@example.invalid"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_id": "S-001",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-15",
+      "result": {
+        "student_id": "S-001",
+        "run_id": "R-FND-A",
+        "score": 69,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-002",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-002",
+        "run_id": "R-FND-A",
+        "score": 97,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-003",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-16",
+      "result": {
+        "student_id": "S-003",
+        "run_id": "R-FND-A",
+        "score": 92,
+        "completed_on": "2026-02-02"
+      }
+    },
+    {
+      "student_id": "S-004",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-15",
+      "result": {
+        "student_id": "S-004",
+        "run_id": "R-FND-A",
+        "score": 83,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-005",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-005",
+        "run_id": "R-FND-A",
+        "score": 69,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-006",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-15",
+      "result": {
+        "student_id": "S-006",
+        "run_id": "R-FND-A",
+        "score": 79,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-007",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-007",
+        "run_id": "R-FND-A",
+        "score": 81,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-008",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-18",
+      "result": {
+        "student_id": "S-008",
+        "run_id": "R-FND-A",
+        "score": 83,
+        "completed_on": "2026-02-02"
+      }
+    },
+    {
+      "student_id": "S-009",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-009",
+        "run_id": "R-FND-A",
+        "score": 99,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-010",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-010",
+        "run_id": "R-FND-A",
+        "score": 77,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-011",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-18",
+      "result": {
+        "student_id": "S-011",
+        "run_id": "R-FND-A",
+        "score": 90,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-012",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-18",
+      "result": {
+        "student_id": "S-012",
+        "run_id": "R-FND-A",
+        "score": 65,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-013",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-18",
+      "result": {
+        "student_id": "S-013",
+        "run_id": "R-FND-A",
+        "score": 71,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-014",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-16",
+      "result": {
+        "student_id": "S-014",
+        "run_id": "R-FND-A",
+        "score": 94,
+        "completed_on": "2026-01-31"
+      }
+    },
+    {
+      "student_id": "S-015",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-15",
+      "result": {
+        "student_id": "S-015",
+        "run_id": "R-FND-A",
+        "score": 75,
+        "completed_on": "2026-02-02"
+      }
+    },
+    {
+      "student_id": "S-016",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-016",
+        "run_id": "R-FND-A",
+        "score": 82,
+        "completed_on": "2026-02-02"
+      }
+    },
+    {
+      "student_id": "S-017",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-017",
+        "run_id": "R-FND-A",
+        "score": 81,
+        "completed_on": "2026-02-01"
+      }
+    },
+    {
+      "student_id": "S-018",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-18",
+      "result": {
+        "student_id": "S-018",
+        "run_id": "R-FND-A",
+        "score": 86,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-019",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-19",
+      "result": {
+        "student_id": "S-019",
+        "run_id": "R-FND-A",
+        "score": 43,
+        "completed_on": "2026-01-30"
+      }
+    },
+    {
+      "student_id": "S-020",
+      "run_id": "R-FND-A",
+      "enrolled_on": "2025-12-15",
+      "result": null
+    }
+  ]
+}

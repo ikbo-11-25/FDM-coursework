@@ -1,0 +1,325 @@
+{
+  "Q01": [
+    {
+      "course_id": "ALG-01",
+      "title": "Алгоритмы",
+      "hours": 48
+    },
+    {
+      "course_id": "FND-01",
+      "title": "Основы Python",
+      "hours": 36
+    }
+  ],
+  "Q02": [
+    {
+      "student_id": "S-001",
+      "display_name": "Участник А",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-013",
+      "display_name": "Участник 013",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-021",
+      "display_name": "Участник 021",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-033",
+      "display_name": "Участник 033",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    },
+    {
+      "student_id": "S-041",
+      "display_name": "Участник 041",
+      "cohort": "DEMO-01",
+      "contact_email": null
+    }
+  ],
+  "Q03": [
+    {
+      "run_id": "R-DB3-A",
+      "course_id": "DB-03",
+      "title": "Проектирование баз данных",
+      "instructor": "Преподаватель 04",
+      "starts_on": "2026-12-07",
+      "capacity": 9
+    },
+    {
+      "run_id": "R-QA-A",
+      "course_id": "QA-01",
+      "title": "Тестирование данных",
+      "instructor": "Преподаватель 06",
+      "starts_on": "2026-12-07",
+      "capacity": 6
+    },
+    {
+      "run_id": "R-VIS-A",
+      "course_id": "VIS-01",
+      "title": "Визуализация данных",
+      "instructor": "Преподаватель 05",
+      "starts_on": "2026-12-07",
+      "capacity": 16
+    },
+    {
+      "run_id": "R-DB3-B",
+      "course_id": "DB-03",
+      "title": "Проектирование баз данных",
+      "instructor": "Преподаватель 05",
+      "starts_on": "2026-12-14",
+      "capacity": 1
+    }
+  ],
+  "Q04": [
+    {
+      "student_id": "S-001",
+      "run_id": "R-FND-A",
+      "title": "Основы Python",
+      "enrolled_on": "2025-12-15",
+      "score": 69,
+      "completed_on": "2026-01-30"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-ALG-A",
+      "title": "Алгоритмы",
+      "enrolled_on": "2025-12-16",
+      "score": 82,
+      "completed_on": "2026-02-07"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-DB1-A",
+      "title": "Модели данных",
+      "enrolled_on": "2026-02-14",
+      "score": 94,
+      "completed_on": "2026-03-27"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-DB2-A",
+      "title": "SQL и соединения",
+      "enrolled_on": "2026-04-07",
+      "score": 83,
+      "completed_on": "2026-05-29"
+    }
+  ],
+  "Q05": [
+    {
+      "run_id": "R-DB3-A",
+      "student_id": "S-002",
+      "score": null
+    },
+    {
+      "run_id": "R-DB3-A",
+      "student_id": "S-003",
+      "score": null
+    },
+    {
+      "run_id": "R-DB3-A",
+      "student_id": "S-004",
+      "score": null
+    },
+    {
+      "run_id": "R-DB3-A",
+      "student_id": "S-005",
+      "score": null
+    },
+    {
+      "run_id": "R-DB3-A",
+      "student_id": "S-006",
+      "score": null
+    },
+    {
+      "run_id": "R-DB3-B",
+      "student_id": null,
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-002",
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-003",
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-004",
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-005",
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-006",
+      "score": null
+    },
+    {
+      "run_id": "R-QA-A",
+      "student_id": "S-007",
+      "score": null
+    },
+    {
+      "run_id": "R-VIS-A",
+      "student_id": null,
+      "score": null
+    }
+  ],
+  "Q06": [
+    {
+      "run_id": "R-DB3-A",
+      "capacity": 9,
+      "occupied": 5,
+      "free_places": 4
+    },
+    {
+      "run_id": "R-DB3-B",
+      "capacity": 1,
+      "occupied": 0,
+      "free_places": 1
+    },
+    {
+      "run_id": "R-QA-A",
+      "capacity": 6,
+      "occupied": 6,
+      "free_places": 0
+    },
+    {
+      "run_id": "R-VIS-A",
+      "capacity": 16,
+      "occupied": 0,
+      "free_places": 16
+    }
+  ],
+  "Q07": [
+    {
+      "course_id": "ALG-01",
+      "assessed": 17,
+      "passed": 16,
+      "pass_percent": 94.1
+    },
+    {
+      "course_id": "ANA-01",
+      "assessed": 11,
+      "passed": 10,
+      "pass_percent": 90.9
+    },
+    {
+      "course_id": "DB-01",
+      "assessed": 17,
+      "passed": 16,
+      "pass_percent": 94.1
+    },
+    {
+      "course_id": "DB-02",
+      "assessed": 12,
+      "passed": 11,
+      "pass_percent": 91.7
+    },
+    {
+      "course_id": "FND-01",
+      "assessed": 34,
+      "passed": 32,
+      "pass_percent": 94.1
+    }
+  ],
+  "Q08": [
+    {
+      "instructor_id": "T-01",
+      "display_name": "Преподаватель 01",
+      "run_count": 0,
+      "seat_count": 0
+    },
+    {
+      "instructor_id": "T-02",
+      "display_name": "Преподаватель 02",
+      "run_count": 0,
+      "seat_count": 0
+    },
+    {
+      "instructor_id": "T-03",
+      "display_name": "Преподаватель 03",
+      "run_count": 0,
+      "seat_count": 0
+    },
+    {
+      "instructor_id": "T-04",
+      "display_name": "Преподаватель 04",
+      "run_count": 1,
+      "seat_count": 9
+    },
+    {
+      "instructor_id": "T-05",
+      "display_name": "Преподаватель 05",
+      "run_count": 2,
+      "seat_count": 17
+    },
+    {
+      "instructor_id": "T-06",
+      "display_name": "Преподаватель 06",
+      "run_count": 1,
+      "seat_count": 6
+    }
+  ],
+  "Q09": [
+    {
+      "student_id": "S-001",
+      "display_name": "Участник А"
+    },
+    {
+      "student_id": "S-007",
+      "display_name": "Участник 007"
+    },
+    {
+      "student_id": "S-008",
+      "display_name": "Участник 008"
+    },
+    {
+      "student_id": "S-009",
+      "display_name": "Участник 009"
+    },
+    {
+      "student_id": "S-010",
+      "display_name": "Участник 010"
+    },
+    {
+      "student_id": "S-011",
+      "display_name": "Участник 011"
+    }
+  ],
+  "Q10": [
+    {
+      "course_id": "ALG-01",
+      "title": "Алгоритмы"
+    },
+    {
+      "course_id": "ANA-01",
+      "title": "Анализ данных"
+    },
+    {
+      "course_id": "DB-01",
+      "title": "Модели данных"
+    },
+    {
+      "course_id": "DB-02",
+      "title": "SQL и соединения"
+    },
+    {
+      "course_id": "FND-01",
+      "title": "Основы Python"
+    }
+  ]
+}

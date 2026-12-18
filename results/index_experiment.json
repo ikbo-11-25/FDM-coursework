@@ -1,0 +1,44 @@
+{
+  "query": "Q02",
+  "n": 50000,
+  "match_count": 50,
+  "parameters": {
+    "cohort": "GR-042"
+  },
+  "equal_rows": true,
+  "warmups": 2,
+  "runs": 7,
+  "python": "3.14.0",
+  "sqlite": "3.50.4",
+  "platform": "Windows AMD64",
+  "before": {
+    "plan": [
+      "SCAN students USING INDEX sqlite_autoindex_students_1"
+    ],
+    "samples_ms": [
+      3.9017,
+      4.1883,
+      2.6567,
+      2.8906,
+      2.8489,
+      2.6152,
+      2.6251
+    ],
+    "median_ms": 2.8489
+  },
+  "after": {
+    "plan": [
+      "SEARCH students USING INDEX idx_students_cohort_missing_email (cohort=?)"
+    ],
+    "samples_ms": [
+      0.048,
+      0.0537,
+      0.0472,
+      0.047,
+      0.0469,
+      0.0469,
+      0.0472
+    ],
+    "median_ms": 0.0472
+  }
+}

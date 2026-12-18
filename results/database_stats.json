@@ -1,0 +1,14 @@
+{
+  "rows": {
+    "students": 48,
+    "instructors": 6,
+    "courses": 8,
+    "course_runs": 10,
+    "course_prerequisites": 7,
+    "enrollments": 108,
+    "results": 91,
+    "enrollment_events": 199
+  },
+  "total": 477,
+  "foreign_key_errors": []
+}

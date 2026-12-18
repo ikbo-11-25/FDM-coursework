@@ -1,0 +1,24 @@
+test_cyclic_graph_and_disconnected_vertex (test_project.GraphAndIndexCase.test_cyclic_graph_and_disconnected_vertex) ... ok
+test_index_keeps_exact_rows_and_uses_same_protocol (test_project.GraphAndIndexCase.test_index_keeps_exact_rows_and_uses_same_protocol) ... ok
+test_inference_reaches_fixed_point (test_project.GraphAndIndexCase.test_inference_reaches_fixed_point) ... ok
+test_import_applies_later_outcome_once_and_preserves_existing_result (test_project.IntegrationCase.test_import_applies_later_outcome_once_and_preserves_existing_result) ... ok
+test_large_import_bad_rows_and_idempotency (test_project.IntegrationCase.test_large_import_bad_rows_and_idempotency) ... ok
+test_malformed_source_changes_nothing (test_project.IntegrationCase.test_malformed_source_changes_nothing) ... ok
+test_seed_produces_same_csv_and_json (test_project.IntegrationCase.test_seed_produces_same_csv_and_json) ... ok
+test_two_writers_cannot_take_the_last_place (test_project.IntegrationCase.test_two_writers_cannot_take_the_last_place) ... ok
+test_aggregation_excludes_missing_scores_and_keeps_empty_runs (test_project.SmallCase.test_aggregation_excludes_missing_scores_and_keeps_empty_runs) ... ok
+test_completion_is_atomic_and_observes_end_date (test_project.SmallCase.test_completion_is_atomic_and_observes_end_date) ... ok
+test_duplicate_composite_key_and_alternate_run_key (test_project.SmallCase.test_duplicate_composite_key_and_alternate_run_key) ... ok
+test_eligibility_uses_all_prerequisites_and_date (test_project.SmallCase.test_eligibility_uses_all_prerequisites_and_date) ... ok
+test_enrollment_rolls_back_after_first_insert_and_after_event (test_project.SmallCase.test_enrollment_rolls_back_after_first_insert_and_after_event) ... ok
+test_exact_small_results_and_optional_relationship (test_project.SmallCase.test_exact_small_results_and_optional_relationship) ... ok
+test_export_read_identifiers_integers_and_both_kinds_of_null (test_project.SmallCase.test_export_read_identifiers_integers_and_both_kinds_of_null) ... ok
+test_full_run_and_duplicate_registration_are_rejected (test_project.SmallCase.test_full_run_and_duplicate_registration_are_rejected) ... ok
+test_graph_data_and_two_inferred_facts (test_project.SmallCase.test_graph_data_and_two_inferred_facts) ... ok
+test_result_cannot_reference_a_nonexistent_enrollment (test_project.SmallCase.test_result_cannot_reference_a_nonexistent_enrollment) ... ok
+test_schema_rejects_score_and_impossible_calendar_date (test_project.SmallCase.test_schema_rejects_score_and_impossible_calendar_date) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.145s
+
+OK

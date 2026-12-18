@@ -1,0 +1,17 @@
+{
+  "Q01": {
+    "parameters": {"category": "foundation", "min_hours": 30},
+    "rows": [{"course_id": "FND-01", "title": "Основы Python", "hours": 36}]
+  },
+  "Q05": {
+    "parameters": {"term": "2026-FALL"},
+    "rows": [
+      {"run_id": "R-DB2-M", "student_id": null, "score": null},
+      {"run_id": "R-VIS-M", "student_id": "S-003", "score": null}
+    ]
+  },
+  "Q09": {
+    "parameters": {"run_id": "R-DB2-M", "as_of": "2026-11-27"},
+    "rows": [{"student_id": "S-001", "display_name": "Алиса"}]
+  }
+}

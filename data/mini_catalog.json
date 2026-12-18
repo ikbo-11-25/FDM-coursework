@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "instructors": [
+    {
+      "code": "T-01",
+      "name": "Ирина"
+    },
+    {
+      "code": "T-02",
+      "name": "Лев"
+    }
+  ],
+  "courses": [
+    {
+      "code": "FND-01",
+      "label": "Основы Python",
+      "hours": 36,
+      "level": "foundation"
+    },
+    {
+      "code": "DB-01",
+      "label": "Модели данных",
+      "hours": 54,
+      "level": "practice"
+    },
+    {
+      "code": "DB-02",
+      "label": "SQL и соединения",
+      "hours": 48,
+      "level": "advanced"
+    },
+    {
+      "code": "VIS-01",
+      "label": "Визуализация",
+      "hours": 24,
+      "level": "practice"
+    }
+  ],
+  "runs": [
+    {
+      "code": "R-FND-M",
+      "course": "FND-01",
+      "teacher": "T-01",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2025-12-15",
+        "start": "2026-01-12",
+        "end": "2026-01-30"
+      },
+      "seats": 4
+    },
+    {
+      "code": "R-DB1-M",
+      "course": "DB-01",
+      "teacher": "T-01",
+      "term": "2026-SPR",
+      "dates": {
+        "opens": "2026-02-08",
+        "start": "2026-03-02",
+        "end": "2026-03-27"
+      },
+      "seats": 3
+    },
+    {
+      "code": "R-DB2-M",
+      "course": "DB-02",
+      "teacher": "T-02",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 1
+    },
+    {
+      "code": "R-VIS-M",
+      "course": "VIS-01",
+      "teacher": "T-02",
+      "term": "2026-FALL",
+      "dates": {
+        "opens": "2026-11-02",
+        "start": "2026-12-07",
+        "end": "2027-01-15"
+      },
+      "seats": 2
+    }
+  ],
+  "prerequisites": [
+    {
+      "course": "DB-01",
+      "requires": "FND-01"
+    },
+    {
+      "course": "DB-02",
+      "requires": "DB-01"
+    }
+  ],
+  "activity": [
+    {
+      "student": "S-001",
+      "run": "R-FND-M",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 80,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-002",
+      "run": "R-FND-M",
+      "registered": "2025-12-20",
+      "outcome": {
+        "score": 59,
+        "date": "2026-01-30"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-FND-M",
+      "registered": "2025-12-20",
+      "outcome": null
+    },
+    {
+      "student": "S-001",
+      "run": "R-DB1-M",
+      "registered": "2026-02-10",
+      "outcome": {
+        "score": 70,
+        "date": "2026-03-27"
+      }
+    },
+    {
+      "student": "S-003",
+      "run": "R-VIS-M",
+      "registered": "2026-11-05",
+      "outcome": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "records": {
+    "created": 0,
+    "updated": 0,
+    "unchanged": 188,
+    "rejected": 8
+  },
+  "errors": [
+    {
+      "source": "students.csv",
+      "section": "students",
+      "position": 51,
+      "message": "Конфликт данных для ключа ('S-001',)"
+    },
+    {
+      "source": "students.csv",
+      "section": "students",
+      "position": 52,
+      "message": "student_name: допустимая длина 1..100"
+    },
+    {
+      "source": "students.csv",
+      "section": "students",
+      "position": 53,
+      "message": "email: ожидается адрес вида name@example.org"
+    },
+    {
+      "source": "catalog.json",
+      "section": "runs",
+      "position": 11,
+      "message": "FOREIGN KEY constraint failed"
+    },
+    {
+      "source": "catalog.json",
+      "section": "runs",
+      "position": 12,
+      "message": "seats: требуется целое число 1..200"
+    },
+    {
+      "source": "catalog.json",
+      "section": "prerequisites",
+      "position": 8,
+      "message": "Новая связь образует цикл пререквизитов"
+    },
+    {
+      "source": "catalog.json",
+      "section": "activity",
+      "position": 109,
+      "message": "Неизвестный студент S-999"
+    },
+    {
+      "source": "catalog.json",
+      "section": "activity",
+      "position": 110,
+      "message": "outcome.score: требуется целое число 0..100"
+    }
+  ]
+}

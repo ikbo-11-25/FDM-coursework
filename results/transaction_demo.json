@@ -1,0 +1,101 @@
+{
+  "student_id": "S-001",
+  "run_id": "R-DB3-A",
+  "failure": "Ошибка: Искусственная ошибка после записи события",
+  "failed_exit_code": 1,
+  "rollback_kept_all_table_counts": true,
+  "before": [
+    {
+      "run_id": "R-DB3-A",
+      "capacity": 9,
+      "occupied": 5,
+      "free_places": 4
+    },
+    {
+      "run_id": "R-DB3-B",
+      "capacity": 1,
+      "occupied": 0,
+      "free_places": 1
+    },
+    {
+      "run_id": "R-QA-A",
+      "capacity": 6,
+      "occupied": 6,
+      "free_places": 0
+    },
+    {
+      "run_id": "R-VIS-A",
+      "capacity": 16,
+      "occupied": 0,
+      "free_places": 16
+    }
+  ],
+  "after_success": [
+    {
+      "run_id": "R-DB3-A",
+      "capacity": 9,
+      "occupied": 6,
+      "free_places": 3
+    },
+    {
+      "run_id": "R-DB3-B",
+      "capacity": 1,
+      "occupied": 0,
+      "free_places": 1
+    },
+    {
+      "run_id": "R-QA-A",
+      "capacity": 6,
+      "occupied": 6,
+      "free_places": 0
+    },
+    {
+      "run_id": "R-VIS-A",
+      "capacity": 16,
+      "occupied": 0,
+      "free_places": 16
+    }
+  ],
+  "history_after_completion": [
+    {
+      "student_id": "S-001",
+      "run_id": "R-FND-A",
+      "title": "Основы Python",
+      "enrolled_on": "2025-12-15",
+      "score": 69,
+      "completed_on": "2026-01-30"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-ALG-A",
+      "title": "Алгоритмы",
+      "enrolled_on": "2025-12-16",
+      "score": 82,
+      "completed_on": "2026-02-07"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-DB1-A",
+      "title": "Модели данных",
+      "enrolled_on": "2026-02-14",
+      "score": 94,
+      "completed_on": "2026-03-27"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-DB2-A",
+      "title": "SQL и соединения",
+      "enrolled_on": "2026-04-07",
+      "score": 83,
+      "completed_on": "2026-05-29"
+    },
+    {
+      "student_id": "S-001",
+      "run_id": "R-DB3-A",
+      "title": "Проектирование баз данных",
+      "enrolled_on": "2026-11-27",
+      "score": 84,
+      "completed_on": "2027-01-16"
+    }
+  ]
+}
